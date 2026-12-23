@@ -1,0 +1,20 @@
+﻿erisim,tur,sinif_takim,opsin_sinifi,uzunluk,kaynak_veritabani,aciklama,durum_notu
+NP_001278316.1,Anolis carolinensis,,RH1,352,NCBI RefSeq,rhodopsin,Temiz
+NP_001014890.1,Bos taurus,,RH1,348,NCBI RefSeq,rhodopsin,Temiz
+XP_026106050.1,Carassius auratus,,RH1,354,NCBI RefSeq,rhodopsin,Temiz
+XP_064930866.1,Columba livia,,RH1,351,NCBI RefSeq,rhodopsin,Temiz
+NP_571287.1,Danio rerio,,RH1,354,NCBI RefSeq,extra-ocular rhodopsin,extra-ocular
+NP_001384426.1,Gallus gallus,,RH1,351,NCBI RefSeq,rhodopsin,Temiz
+NP_000530.1,Homo sapiens,,RH1,348,NCBI RefSeq,rhodopsin,Temiz
+XP_005997879.1,Latimeria chalumnae,,RH1,355,NCBI RefSeq,rhodopsin,Temiz
+XP_077307726.1,Lithobates pipiens,,RH1,354,NCBI RefSeq,rhodopsin,Temiz
+NP_663358.1,Mus musculus,,RH1,348,NCBI RefSeq,rhodopsin,Temiz
+NP_001121099.1,Ornithorhynchus anatinus,,RH1,353,NCBI RefSeq,rhodopsin,Temiz
+NP_001098165.1,Oryzias latipes,,RH1,354,NCBI RefSeq,rhodopsin,Temiz
+NP_001117008.1,Salmo salar,,RH1,353,NCBI RefSeq,rod-like opsin,like
+XP_074139959.1,Sminthopsis crassicaudata,,RH1,348,NCBI RefSeq,rhodopsin,Temiz
+NP_001070163.1,Taeniopygia guttata,,RH1,351,NCBI RefSeq,rhodopsin,Temiz
+NP_001029021.1,Takifugu rubripes,,RH1,353,NCBI RefSeq,extra-ocular rhodopsin,extra-ocular
+NP_001267588.1,Tursiops truncatus,,RH1,348,NCBI RefSeq,rhodopsin,Temiz
+XP_044307299.1,Varanus komodoensis,,RH1,352,NCBI RefSeq,rhodopsin,Temiz
+XP_018114543.1,Xenopus laevis,,RH1,354,NCBI RefSeq,rhodopsin-like,like
